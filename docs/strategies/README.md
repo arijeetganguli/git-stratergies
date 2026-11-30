@@ -1,0 +1,13 @@
+# Strategy guides
+
+These pages describe common Git collaboration and release workflows. They are patterns that can be combined, not mutually exclusive products.
+
+- [Trunk-based development](trunk-based.md)
+- [GitHub Flow](github-flow.md)
+- [GitLab Flow](gitlab-flow.md)
+- [Gitflow](gitflow.md)
+- [Release branches](release-branches.md)
+- [Fork-based contribution](fork-based.md)
+- [Environment branches](environment-branches.md) — why persistent per-environment branches are usually not the first choice
+
+For a side-by-side overview, see the [strategy comparison](../strategy-comparison.md). To decide which constraints matter for your team, use the [decision guide](../decision-guide.md).
