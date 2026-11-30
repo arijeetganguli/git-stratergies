@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 570" role="img" aria-labelledby="title desc">
+  <title id="title">Choose a Git branching strategy</title>
+  <desc id="desc">A decision map that connects contribution access, release cadence, supported versions, and stabilization needs to common Git workflows.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #172033; }
+      .title { font-size: 30px; font-weight: 700; }
+      .question { font-size: 17px; font-weight: 700; }
+      .answer { font-size: 14px; fill: #39445a; }
+      .card { fill: #ffffff; stroke: #bdc9dc; stroke-width: 2; rx: 14; }
+      .choice { fill: #e8f1ff; stroke: #3569aa; stroke-width: 2; rx: 14; }
+      .arrow { stroke: #56657c; stroke-width: 2.5; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 12px; font-weight: 700; fill: #42526b; }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#56657c"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="570" rx="20" fill="#f5f8fc"/>
+  <text x="40" y="52" class="title">Start with your constraints, not a branch-name trend</text>
+
+  <rect x="40" y="100" width="270" height="92" class="card"/>
+  <text x="60" y="134" class="question">External contributors?</text>
+  <text x="60" y="160" class="answer">Need a write-permission boundary?</text>
+  <path d="M310 146 H385" class="arrow"/>
+  <text x="330" y="132" class="label">YES</text>
+  <rect x="405" y="100" width="245" height="92" class="choice"/>
+  <text x="428" y="137" class="question">Fork contribution</text>
+  <text x="428" y="164" class="answer">Pair with a release flow</text>
+
+  <path d="M175 192 V250" class="arrow"/>
+  <text x="188" y="226" class="label">NO</text>
+  <rect x="40" y="270" width="270" height="100" class="card"/>
+  <text x="60" y="305" class="question">Support older versions?</text>
+  <text x="60" y="332" class="answer">Do shipped lines need fixes?</text>
+  <path d="M310 320 H385" class="arrow"/>
+  <text x="330" y="305" class="label">YES</text>
+  <rect x="405" y="270" width="245" height="100" class="choice"/>
+  <text x="428" y="307" class="question">Trunk + release lines</text>
+  <text x="428" y="334" class="answer">Define backports and EOL</text>
+
+  <path d="M175 370 V425 H385" class="arrow"/>
+  <text x="188" y="406" class="label">NO</text>
+  <rect x="405" y="395" width="245" height="100" class="card"/>
+  <text x="428" y="432" class="question">Frequent integration safe?</text>
+  <text x="428" y="459" class="answer">Fast checks, small changes?</text>
+  <path d="M650 445 H725" class="arrow"/>
+  <text x="675" y="430" class="label">YES</text>
+  <rect x="745" y="395" width="220" height="100" class="choice"/>
+  <text x="765" y="432" class="question">Trunk / GitHub Flow</text>
+  <text x="765" y="459" class="answer">Short branches, protected main</text>
+
+  <path d="M530 495 V530 H725" class="arrow"/>
+  <text x="545" y="521" class="label">NO / STABILIZATION NEEDED</text>
+  <rect x="745" y="510" width="220" height="48" class="choice"/>
+  <text x="765" y="540" class="question">Release branch or Gitflow</text>
+</svg>

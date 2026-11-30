@@ -2,6 +2,8 @@
 
 Use this guide to narrow the options. A branching strategy defines how work is isolated, integrated, released, and maintained; it does not replace code review, testing, or release controls.
 
+![A visual decision map for selecting a Git branching strategy by release cadence, supported versions, and repository access](assets/strategy-selector.svg)
+
 ## Questions to answer first
 
 Write down answers as a team before picking a model:
@@ -25,6 +27,9 @@ Avoid choosing based on team size alone. A small team with several supported rel
 - **You must maintain several released versions independently?** Use release branches per supported line, with a documented fix-forward/backport policy. Keep feature development on trunk where possible.
 - **You need distinct development, testing, and production promotion stages?** Model those stages in CI/CD and deployment environments first. Consider GitLab Flow's environment-oriented conventions only if they solve a real coordination problem; do not use permanent environment branches as an automatic substitute for deployments.
 - **You have formal integration, release, and hotfix branches with planned versioned releases?** Gitflow may fit, but validate that its branch overhead is worth the isolation.
+- **Your release is assembled from a scheduled set of changes?** Consider a release train. Use a release branch only when the train needs an isolated stabilization window or maintenance after shipping.
+- **You want a lightweight `main` + feature branch model with release tags and occasional hotfixes?** Consider OneFlow, but be explicit about its tagging and hotfix merge-back conventions.
+- **You are choosing between one repository and many?** Decide repository topology separately using the [monorepo and multirepo guide](scenarios/multi-repository.md).
 - **You are unsure?** Start with the simplest workflow that meets current constraints, measure integration and release pain, and revisit it after a defined trial.
 
 ## A practical selection method

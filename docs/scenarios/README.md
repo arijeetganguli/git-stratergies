@@ -7,5 +7,6 @@ Use the guide closest to your constraints as a starting point, then validate the
 - [Open-source projects](open-source.md)
 - [Regulated or high-assurance teams](regulated-teams.md)
 - [Monorepos](monorepos.md)
+- [Multirepos and repository topology](multi-repository.md) — including per-repository workflow choices
 - [Multiple supported versions](multiple-supported-versions.md)
 - [Distributed and multi-time-zone teams](distributed-teams.md)

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" role="img" aria-labelledby="title desc">
+  <title id="title">Three common Git branch lifecycles</title>
+  <desc id="desc">A simplified visual comparison of trunk-based development, short-lived feature branches, and a release branch for stabilization.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #182238; }
+      .heading { font-size: 21px; font-weight: 700; }
+      .small { font-size: 13px; fill: #526078; }
+      .line-main { stroke: #2367b1; stroke-width: 5; fill: none; }
+      .line-feature { stroke: #3a9465; stroke-width: 4; fill: none; }
+      .line-release { stroke: #b66b23; stroke-width: 4; fill: none; }
+      .dot { fill: #fff; stroke: #2367b1; stroke-width: 4; }
+      .panel { fill: #fff; stroke: #cbd5e1; stroke-width: 2; rx: 16; }
+    </style>
+  </defs>
+  <rect width="1000" height="540" rx="20" fill="#f5f8fc"/>
+  <text x="38" y="48" class="heading" style="font-size:29px">Branch shape should reflect real release needs</text>
+
+  <rect x="30" y="78" width="940" height="125" class="panel"/>
+  <text x="52" y="110" class="heading">Trunk-based development</text>
+  <text x="52" y="132" class="small">Small changes integrate continuously; optional topic branches stay short-lived.</text>
+  <path d="M80 170 H910" class="line-main"/>
+  <path d="M270 170 V144 H340 V170 M540 170 V144 H610 V170 M760 170 V144 H825 V170" class="line-feature"/>
+  <circle cx="130" cy="170" r="7" class="dot"/><circle cx="430" cy="170" r="7" class="dot"/><circle cx="690" cy="170" r="7" class="dot"/><circle cx="890" cy="170" r="7" class="dot"/>
+  <text x="80" y="193" class="small">main / trunk</text>
+
+  <rect x="30" y="218" width="940" height="125" class="panel"/>
+  <text x="52" y="250" class="heading">Short feature branches (GitHub Flow-style)</text>
+  <text x="52" y="272" class="small">A focused branch is reviewed, merged, and usually deleted; integration still returns to main.</text>
+  <path d="M80 315 H910" class="line-main"/>
+  <path d="M240 315 V290 H350 V315 M485 315 V290 H590 V315 M720 315 V290 H830 V315" class="line-feature"/>
+  <circle cx="130" cy="315" r="7" class="dot"/><circle cx="420" cy="315" r="7" class="dot"/><circle cx="660" cy="315" r="7" class="dot"/><circle cx="890" cy="315" r="7" class="dot"/>
+  <text x="80" y="338" class="small">main / trunk</text>
+
+  <rect x="30" y="358" width="940" height="150" class="panel"/>
+  <text x="52" y="390" class="heading">Trunk plus a release branch</text>
+  <text x="52" y="412" class="small">Use a separate line only for stabilization or fixes to a supported version; merge fixes forward.</text>
+  <path d="M80 465 H910" class="line-main"/>
+  <path d="M510 465 V440 H890" class="line-release"/>
+  <circle cx="130" cy="465" r="7" class="dot"/><circle cx="360" cy="465" r="7" class="dot"/><circle cx="510" cy="465" r="7" class="dot"/><circle cx="700" cy="465" r="7" class="dot"/><circle cx="890" cy="465" r="7" class="dot"/>
+  <text x="80" y="491" class="small">main / trunk</text>
+  <text x="640" y="436" class="small">release/2.x</text>
+</svg>

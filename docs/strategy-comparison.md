@@ -8,9 +8,24 @@ The names below describe common patterns, not rigid standards. Teams often combi
 | [GitHub Flow](strategies/github-flow.md) | Short topic branch, review, merge to default branch, deploy | Teams using pull-request review and a continuously releasable default branch | Can turn into slow, oversized pull requests if branches live too long |
 | [GitLab Flow](strategies/gitlab-flow.md) | Topic branches plus optional release or environment branches | Teams needing a bridge between development and controlled promotion/release | Environment branches can drift and create confusing merge directions |
 | [Gitflow](strategies/gitflow.md) | `main`, `develop`, feature, release, and hotfix branches | Planned versioned releases with a real integration/stabilization phase | More branches, merges, and process; poor fit for continuous deployment |
+| [OneFlow](strategies/oneflow.md) | `main`, short-lived feature branches, release tags, occasional hotfix branches | Teams seeking a lighter versioned-release convention | Less prescriptive; requires clear tag and hotfix rules |
+| [Feature-branch workflow](strategies/feature-branching.md) | A branch per change, merged after completion/review | Isolating work that takes more than a day or needs review | Branch lifetime and batch size matter more than the name; long branches drift |
 | [Release branches](strategies/release-branches.md) | Trunk for development plus one branch per release/support line | Stabilization windows or multiple supported versions | Backports and branch security/maintenance accumulate over time |
+| [Release train](strategies/release-trains.md) | Changes target a regular release date; scope is selected by readiness | Predictable delivery windows across a product or portfolio | Scope cutoffs, missed-train delay, and train coordination |
 | [Fork-based contribution](strategies/fork-based.md) | Contributors push to forks; proposals merge to canonical repository | Open source or restricted write access | Extra synchronization steps and maintainer triage |
 | Environment branches | Persistent branch per environment (for example, test/stage/prod) | Rare cases where a branch itself must represent a reviewed promotion artifact | Branch drift, reverse merges, and unclear source of truth; often better handled by CI/CD |
+
+![Visual comparison of trunk-based, topic-branch, and release-branch lifecycles](assets/branching-models.svg)
+
+## Strategy combinations
+
+These are common combinations rather than new named models:
+
+- **Trunk + release branches:** default for a team that integrates frequently but maintains a few shipped versions.
+- **GitHub Flow + forks:** common for open-source projects: short proposal branches in contributors' forks, merged into a protected upstream default branch.
+- **Release train + trunk:** a predictable calendar with continuous integration; cut a short release branch only when the train needs stabilization.
+- **Monorepo + component release metadata:** one integration history while components have separate versions and deployment schedules.
+- **Multirepo + portfolio baseline:** each repository selects its own workflow, with shared minimum security and provenance controls.
 
 ## Compare on the dimensions that matter
 
@@ -31,5 +46,7 @@ The names below describe common patterns, not rigid standards. Teams often combi
 - **Release branches vs. one trunk:** Release branches allow fixes and validation for a shipped version without delaying ongoing development. They create backport obligations and can diverge. One trunk is simpler when only the latest version matters.
 - **Forks vs. shared branches:** Forks limit write permissions and protect the canonical repository. They add synchronization and review steps. Shared branches are simpler for trusted teams with appropriate repository permissions.
 - **Environment branches vs. deployment promotion:** Branches make different snapshots visible, but merging them to promote code can obscure exactly what was tested. Building once and promoting the same immutable artifact through environments usually gives a clearer chain of custody.
+- **Release train vs. release branch:** A train is a calendar and scope-selection policy; it does not require a long-lived branch. Create a branch only if the release needs code isolation after scope cutoff.
+- **OneFlow vs. Gitflow:** OneFlow avoids a permanent `develop` branch and relies on `main`, tags, and targeted hotfixes. This is simpler, but conventions for release identification and maintenance need to be agreed by the team.
 
 For detailed conditions and failure handling, read the corresponding [strategy guides](strategies/).
