@@ -1,5 +1,7 @@
 # Environment branches: use with care
 
+![Animated caution diagram: environment branch promotions can drift and require reverse merges; promote the same artifact instead](../assets/animations/environment-branches.gif)
+
 An environment-branch workflow keeps a persistent branch for each deployment environment, such as `testing`, `staging`, and `production`, and merges changes from one branch to the next to promote them.
 
 This is not the same as a release branch. A release branch represents a version or support line; an environment branch represents a deployment destination. Confusing the two creates unclear ownership and release history.

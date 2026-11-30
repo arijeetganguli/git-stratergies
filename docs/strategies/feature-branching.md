@@ -1,5 +1,7 @@
 # Feature-branch workflow
 
+![Animated branching diagram: a feature branch is created, kept in sync, reviewed, merged, and deleted](../assets/animations/feature-branching.gif)
+
 Feature branching means isolating a change on a branch before integrating it. It is a broad practice, not a complete release strategy: it does not prescribe branch lifetime, review policy, merge method, release cadence, or support for old versions.
 
 ## A healthy short-lived version

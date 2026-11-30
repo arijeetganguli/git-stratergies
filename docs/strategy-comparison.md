@@ -27,10 +27,6 @@ These are common combinations rather than new named models:
 - **Monorepo + component release metadata:** one integration history while components have separate versions and deployment schedules.
 - **Multirepo + portfolio baseline:** each repository selects its own workflow, with shared minimum security and provenance controls.
 
-## Governance tools are an overlay, not a branch strategy
-
-Tools that audit branch age, protection settings, naming, release baselines, or policy drift can support any selected workflow. They do not decide whether a team should use trunk-based development, Gitflow, or another model. See [governance tooling](governance-tooling.md) for a concrete example and its integration limits.
-
 ## Compare on the dimensions that matter
 
 | Dimension | Questions to ask |

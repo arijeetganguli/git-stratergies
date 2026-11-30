@@ -1,5 +1,7 @@
 # Release branches
 
+![Animated branching diagram: a release branch is cut for stabilization and fixes are merged back to main](../assets/animations/release-branches.gif)
+
 A release branch separates work for a specific release or supported version from ongoing development. It is commonly paired with trunk-based development or GitHub Flow: normal work integrates on `main`, and a branch is created only when the release needs an independent stabilization or maintenance path.
 
 ## Typical workflow

@@ -1,5 +1,7 @@
 # Release trains
 
+![Animated release-train diagram: ready changes enter the scheduled candidate while late work waits for the next departure](../assets/animations/release-trains.gif)
+
 A release train ships on a predictable schedule. Changes that are ready make a departure; changes that miss the cutoff wait for the next train. A train is a planning and scope policy, not a particular branch topology.
 
 ## Typical workflow

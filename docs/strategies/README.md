@@ -1,6 +1,7 @@
 # Strategy guides
 
 These pages describe common Git collaboration and release workflows. They are patterns that can be combined, not mutually exclusive products.
+Each strategy page includes a looping animation of its main branch lifecycle.
 
 - [Trunk-based development](trunk-based.md)
 - [GitHub Flow](github-flow.md)

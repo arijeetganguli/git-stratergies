@@ -1,5 +1,7 @@
 # GitLab Flow
 
+![Animated branching diagram: a release branch is cut from main, stabilized, and fixes are propagated back](../assets/animations/gitlab-flow.gif)
+
 GitLab Flow is a family of workflows that combine topic branches with a primary development branch and, where needed, release or environment branches. The term is used in more than one way, so a team adopting it should document exactly what each branch represents and how changes move.
 
 ## Common variants

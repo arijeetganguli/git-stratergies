@@ -1,5 +1,7 @@
 # GitHub Flow
 
+![Animated branching diagram: a focused topic branch moves through pull request review and merges into main](../assets/animations/github-flow.gif)
+
 GitHub Flow is a lightweight collaboration pattern: changes are proposed on short-lived branches, reviewed, merged to the default branch, and may then be deployed. It is not limited to GitHub; the same workflow can be implemented with other hosting services.
 
 ## Typical workflow

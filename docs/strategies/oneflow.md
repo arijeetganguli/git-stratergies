@@ -1,5 +1,7 @@
 # OneFlow
 
+![Animated branching diagram: OneFlow integrates features into main, tags releases, and propagates hotfixes](../assets/animations/oneflow.gif)
+
 OneFlow is a lightweight convention for versioned projects that want one primary development line rather than Gitflow's permanent `develop` branch. Implementations vary; agree on the exact branch and tag rules before adopting the name.
 
 ## Common shape

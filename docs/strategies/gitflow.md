@@ -1,5 +1,7 @@
 # Gitflow
 
+![Animated branching diagram: Gitflow moves changes through feature, develop, release, main, and hotfix branches](../assets/animations/gitflow.gif)
+
 Gitflow is a structured model intended for versioned releases with separate development, release-stabilization, and production-maintenance paths. The classic model uses long-lived `main` and `develop` branches plus short-lived feature, release, and hotfix branches.
 
 ## Branch roles

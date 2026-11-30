@@ -1,5 +1,7 @@
 # Trunk-based development
 
+![Animated branching diagram: small changes use short-lived branches and integrate frequently into main](../assets/animations/trunk-based.gif)
+
 Trunk-based development centers work on one shared integration branch (the trunk, usually `main`). Developers integrate small changes frequently, either directly or through short-lived topic branches. "Short-lived" is a team commitment: branches should normally last hours or a few days, not weeks.
 
 ## Typical workflow

@@ -1,5 +1,7 @@
 # Fork-based contribution workflow
 
+![Animated branching diagram: a contributor works in a fork and submits a pull request for maintainers to merge upstream](../assets/animations/fork-based.gif)
+
 In a fork-based workflow, contributors create a personal or team-owned copy (a fork) of the canonical repository, push branches to that copy, and propose changes back through a pull or merge request. The canonical repository remains under maintainer control.
 
 Forking is a contribution and permission model, not a release strategy. Combine it with a clearly chosen integration workflow, such as GitHub Flow or trunk-based development.

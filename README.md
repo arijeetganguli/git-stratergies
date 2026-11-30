@@ -26,7 +26,6 @@ The diagrams are clickable shortcuts to the related guidance.
 | Accept contributions without granting repository write access | [Fork-based contribution](docs/strategies/fork-based.md) |
 | Coordinate work across many repositories | [Multirepo guidance](docs/scenarios/multi-repository.md) |
 | Let components share code and change together | [Monorepo guidance](docs/scenarios/monorepos.md) |
-| Audit branch hygiene and policy drift over time | [Governance tooling](docs/governance-tooling.md) |
 
 ## Contents
 
@@ -39,7 +38,6 @@ The diagrams are clickable shortcuts to the related guidance.
 - [Glossary](docs/glossary.md) — terms used throughout this handbook.
 - [Frequently asked questions](docs/faq.md) — concise answers to common branching-strategy questions.
 - [GitHub repository discoverability](docs/seo-and-aeo.md) — repository description/topics and answer-friendly Markdown guidance.
-- [Governance tooling](docs/governance-tooling.md) — how audits and enforcement complement (but do not replace) a branching strategy.
 
 ## The short version
 
