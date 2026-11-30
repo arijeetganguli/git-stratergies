@@ -4,6 +4,8 @@ Use this guide to narrow the options. A branching strategy defines how work is i
 
 ![A visual decision map for selecting a Git branching strategy by release cadence, supported versions, and repository access](assets/strategy-selector.svg)
 
+Branching strategy and governance tooling are separate choices: first select how the team works, then decide how to monitor and enforce its policies. See [governance tooling](governance-tooling.md).
+
 ## Questions to answer first
 
 Write down answers as a team before picking a model:
