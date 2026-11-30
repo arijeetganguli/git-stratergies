@@ -37,8 +37,7 @@ The diagrams are clickable shortcuts to the related guidance.
 - [Team policy template](docs/templates/team-policy.md) — a concise policy to customize and publish.
 - [Glossary](docs/glossary.md) — terms used throughout this handbook.
 - [Frequently asked questions](docs/faq.md) — concise answers to common branching-strategy questions.
-- [Search-optimized handbook home](index.md) — GitHub Pages landing page with page metadata and structured FAQ data.
-- [SEO and AEO setup](docs/seo-and-aeo.md) — metadata included, publishing steps, and realistic limitations.
+- [GitHub repository discoverability](docs/seo-and-aeo.md) — repository description/topics and answer-friendly Markdown guidance.
 
 ## The short version
 

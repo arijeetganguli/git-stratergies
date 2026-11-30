@@ -1,35 +1,29 @@
-# SEO and answer-engine metadata
+# GitHub repository discoverability and answer-friendly docs
 
-The repository includes a GitHub Pages/Jekyll setup so the handbook can be published as a crawlable site. Search metadata is useful only after Pages is enabled and the site builds successfully.
+This project is intended to be read and contributed to as a GitHub repository, not published as a separate website. GitHub renders the README and Markdown files directly; repository owners cannot add arbitrary HTML `<meta>` tags or custom structured-data scripts to those pages.
 
-## Included
+## Make the GitHub repository easier to find
 
-- `_config.yml` sets the site's title, description, language, canonical host, project `baseurl`, and metadata keywords.
-- `jekyll-seo-tag` emits page title/description, canonical and social metadata, and structured site/page metadata.
-- The custom head include emits a keywords tag and `robots` directive.
-- The FAQ page includes concise question-and-answer content plus Schema.org `FAQPage` JSON-LD.
-- `jekyll-sitemap` generates a sitemap for crawlers.
-- The landing page uses descriptive headings, explanatory link text, and image alt text.
+Set the repository's **About** description and topics on GitHub:
 
-## Enable GitHub Pages
+- Suggested description: `A practical, vendor-neutral guide to Git branching strategies for teams, including trade-offs, monorepo and multirepo workflows, release guidance, and recovery playbooks.`
+- Suggested topics: `git`, `git-workflow`, `branching-strategy`, `trunk-based-development`, `gitflow`, `github-flow`, `monorepo`, `multirepo`, `version-control`, `developer-guide`
 
-1. Open the repository's **Settings → Pages**.
-2. Select **Deploy from a branch**.
-3. Choose `main` and the repository root (`/`) as the source, then save.
-4. Wait for the Pages deployment to complete and check the published landing page, FAQ page, and generated `sitemap.xml`.
-5. If the repository is renamed or served from a custom domain, update `url` and `baseurl` in `_config.yml` and verify canonical URLs.
+To update them, open the repository on GitHub, use the gear icon in the **About** panel to edit the description and website field, and add relevant repository topics. Leave the website field empty unless there is a real project website.
 
-The configured project-site path is `/git-stratergies`, matching the current repository name. GitHub Pages settings are hosted-side configuration; this repository cannot enable them on its own.
+The README is the main landing page for repository visitors. Keep the project purpose, key terms, and links to the decision guide, strategy comparison, scenarios, and FAQ near the top. Use meaningful page titles, descriptive link text, and alt text for images.
 
-## SEO/AEO content practices
+## Make answers easy to understand and cite
 
-- Put the direct answer near the top of a question page, then add conditions and trade-offs.
-- Use headings phrased around real reader questions, and link answers to their detailed guides.
-- Keep each page focused and use accurate titles and descriptions; do not stuff keywords.
-- Keep the FAQ visible in normal page content as well as structured data.
-- Give diagrams useful alternative text and keep equivalent information in text.
-- Recheck links, canonical URLs, sitemap output, and structured data after changing the site path or publishing setup.
+- Put a direct, self-contained answer near the top of each guide.
+- Use headings that match real questions, then explain assumptions, trade-offs, and when another option is better.
+- Link a summary to the detailed strategy or scenario page.
+- Keep diagrams accompanied by equivalent text and useful alt text.
+- Prefer useful terminology and precise descriptions over repeated keywords.
+- Keep advice factual, vendor-neutral where possible, and clear about limitations.
 
-## Limitations
+The [FAQ](faq.md) uses visible question-and-answer headings that work in GitHub's regular Markdown renderer. The README's `<details>` sections provide optional collapsible answers where GitHub supports them.
 
-Metadata does not guarantee rankings, citations, or inclusion in AI-generated answers. The `keywords` meta tag is provided for completeness but is not a meaningful ranking signal for major search engines. FAQ structured data helps describe page content; search engines control whether they show enhanced results. Clear, accurate, useful content and crawlable published pages matter more than metadata alone.
+## What this repository does not do
+
+There is no Jekyll configuration, GitHub Pages setup, sitemap, custom canonical URL, or custom `meta keywords` tag in this repository. GitHub controls the page metadata for its repository interface. Search and answer engines may index public GitHub content, but there is no guarantee of rankings or citations; clear, accurate, maintained documentation is the useful part we control.
