@@ -29,6 +29,7 @@ Avoid choosing based on team size alone. A small team with several supported rel
 - **You have formal integration, release, and hotfix branches with planned versioned releases?** Gitflow may fit, but validate that its branch overhead is worth the isolation.
 - **Your release is assembled from a scheduled set of changes?** Consider a release train. Use a release branch only when the train needs an isolated stabilization window or maintenance after shipping.
 - **You want a lightweight `main` + feature branch model with release tags and occasional hotfixes?** Consider OneFlow, but be explicit about its tagging and hotfix merge-back conventions.
+- **Several large features must remain in progress at once, may depend on one another, and must be released independently?** Consider [Parallel Feature Streams](strategies/parallel-feature-streams.md) if developers can keep branches synchronized and hide unready features behind reliable flags. It is an additive workflow pattern, not a replacement for a release policy.
 - **You are choosing between one repository and many?** Decide repository topology separately using the [monorepo and multirepo guide](scenarios/multi-repository.md).
 - **You are unsure?** Start with the simplest workflow that meets current constraints, measure integration and release pain, and revisit it after a defined trial.
 

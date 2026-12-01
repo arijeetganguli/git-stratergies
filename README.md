@@ -1,6 +1,6 @@
 # Git Branching Strategies: A Practical Field Guide
 
-A vendor-neutral handbook for choosing, adopting, and operating a Git branching strategy. Compare trunk-based development, GitHub Flow, GitLab Flow, Gitflow, release branches, and other workflows for teams ranging from a solo maintainer to a large organization with multiple products, release trains, and compliance requirements.
+A vendor-neutral handbook for choosing, adopting, and operating a Git branching strategy. Compare trunk-based development, GitHub Flow, GitLab Flow, Gitflow, Parallel Feature Streams, release branches, and other workflows for teams ranging from a solo maintainer to a large organization with multiple products, release trains, and compliance requirements.
 
 There is no universally best branching model. The right choice depends on how often you release, how much work can safely integrate, how many supported versions you maintain, and what review or audit controls you need. This guide helps you make those trade-offs deliberately.
 
@@ -23,6 +23,7 @@ The diagrams are clickable shortcuts to the related guidance.
 | Integrate and release small changes often | [Trunk-based development](docs/strategies/trunk-based.md) or [GitHub Flow](docs/strategies/github-flow.md) |
 | Stabilize a scheduled release | [Release branches](docs/strategies/release-branches.md) or [release trains](docs/strategies/release-trains.md) |
 | Maintain older supported versions | [Release branches](docs/strategies/release-branches.md) |
+| Develop several long-running features in parallel and release them independently | [Parallel Feature Streams](docs/strategies/parallel-feature-streams.md) |
 | Accept contributions without granting repository write access | [Fork-based contribution](docs/strategies/fork-based.md) |
 | Coordinate work across many repositories | [Multirepo guidance](docs/scenarios/multi-repository.md) |
 | Let components share code and change together | [Monorepo guidance](docs/scenarios/monorepos.md) |
@@ -31,7 +32,7 @@ The diagrams are clickable shortcuts to the related guidance.
 
 - [Decision guide](docs/decision-guide.md) — a guided set of questions and a decision tree.
 - [Strategy comparison](docs/strategy-comparison.md) — workflows, best-fit conditions, drawbacks, and alternatives.
-- [Strategy guides](docs/strategies/README.md) — trunk-based development, feature branching, GitHub Flow, GitLab Flow, Gitflow, OneFlow, release branches, release trains, and fork-based contribution.
+- [Strategy guides](docs/strategies/README.md) — trunk-based development, feature branching, Parallel Feature Streams, GitHub Flow, GitLab Flow, Gitflow, OneFlow, release branches, release trains, and fork-based contribution.
 - [Scenario guides](docs/scenarios/README.md) — recommendations for team size, release cadence, open source, regulated work, monorepos, multirepos, and multiple supported versions.
 - [Playbooks](docs/playbooks/README.md) — adoption, hotfixes, conflicts, failed releases, and recovery.
 - [Team policy template](docs/templates/team-policy.md) — a concise policy to customize and publish.
