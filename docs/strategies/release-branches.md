@@ -1,41 +1,35 @@
 # Release branches
 
-![Animated branching diagram: a release branch is cut for stabilization and fixes are merged back to main](../assets/animations/release-branches.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Continue normal work on main</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Continue normal work on main</summary>
-
-![Checkpoint 1: Continue normal work on main](../assets/animation-steps/release-branches/step-1.png)
+![Step 01 of 05: Continue normal work on main](../assets/strategy-steps/release-branches/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Cut a branch from the release point</summary>
+<summary>Step 02 — Cut a branch from the release point</summary>
 
-![Checkpoint 2: Cut a branch from the release point](../assets/animation-steps/release-branches/step-2.png)
+![Step 02 of 05: Cut a branch from the release point](../assets/strategy-steps/release-branches/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Stabilize and accept scoped fixes</summary>
+<summary>Step 03 — Stabilize and accept scoped fixes</summary>
 
-![Checkpoint 3: Stabilize and accept scoped fixes](../assets/animation-steps/release-branches/step-3.png)
+![Step 03 of 05: Stabilize and accept scoped fixes](../assets/strategy-steps/release-branches/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Send each fix back to main</summary>
+<summary>Step 04 — Send each fix back to main</summary>
 
-![Checkpoint 4: Send each fix back to main](../assets/animation-steps/release-branches/step-4.png)
+![Step 04 of 05: Send each fix back to main](../assets/strategy-steps/release-branches/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Tag the release and retire the branch when support ends</summary>
+<summary>Step 05 — Tag the release and retire the branch when support ends</summary>
 
-![Checkpoint 5: Tag the release and retire the branch when support ends](../assets/animation-steps/release-branches/step-5.png)
-</details>
+![Step 05 of 05: Tag the release and retire the branch when support ends](../assets/strategy-steps/release-branches/step-05.png)
 </details>
 
 A release branch separates work for a specific release or supported version from ongoing development. It is commonly paired with trunk-based development or GitHub Flow: normal work integrates on `main`, and a branch is created only when the release needs an independent stabilization or maintenance path.

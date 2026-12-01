@@ -1,41 +1,35 @@
 # Release trains
 
-![Animated release-train diagram: ready changes enter the scheduled candidate while late work waits for the next departure](../assets/animations/release-trains.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Integrate continuously between departures</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Integrate continuously between departures</summary>
-
-![Checkpoint 1: Integrate continuously between departures](../assets/animation-steps/release-trains/step-1.png)
+![Step 01 of 05: Integrate continuously between departures](../assets/strategy-steps/release-trains/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Set a cutoff and readiness checklist</summary>
+<summary>Step 02 — Set a cutoff and readiness checklist</summary>
 
-![Checkpoint 2: Set a cutoff and readiness checklist](../assets/animation-steps/release-trains/step-2.png)
+![Step 02 of 05: Set a cutoff and readiness checklist](../assets/strategy-steps/release-trains/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Select ready changes for this train</summary>
+<summary>Step 03 — Select ready changes for this train</summary>
 
-![Checkpoint 3: Select ready changes for this train](../assets/animation-steps/release-trains/step-3.png)
+![Step 03 of 05: Select ready changes for this train](../assets/strategy-steps/release-trains/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Test one release candidate and ship it</summary>
+<summary>Step 04 — Test one release candidate and ship it</summary>
 
-![Checkpoint 4: Test one release candidate and ship it](../assets/animation-steps/release-trains/step-4.png)
+![Step 04 of 05: Test one release candidate and ship it](../assets/strategy-steps/release-trains/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Keep late changes safe for the next train</summary>
+<summary>Step 05 — Keep late changes safe for the next train</summary>
 
-![Checkpoint 5: Keep late changes safe for the next train](../assets/animation-steps/release-trains/step-5.png)
-</details>
+![Step 05 of 05: Keep late changes safe for the next train](../assets/strategy-steps/release-trains/step-05.png)
 </details>
 
 A release train ships on a predictable schedule. Changes that are ready make a departure; changes that miss the cutoff wait for the next train. A train is a planning and scope policy, not a particular branch topology.

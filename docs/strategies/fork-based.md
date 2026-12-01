@@ -1,41 +1,35 @@
 # Fork-based contribution workflow
 
-![Animated branching diagram: a contributor works in a fork and submits a pull request for maintainers to merge upstream](../assets/animations/fork-based.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Maintainer publishes the canonical project</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Maintainer publishes the canonical project</summary>
-
-![Checkpoint 1: Maintainer publishes the canonical project](../assets/animation-steps/fork-based/step-1.png)
+![Step 01 of 05: Maintainer publishes the canonical project](../assets/strategy-steps/fork-based/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Contributor creates and syncs a fork</summary>
+<summary>Step 02 — Contributor creates and syncs a fork</summary>
 
-![Checkpoint 2: Contributor creates and syncs a fork](../assets/animation-steps/fork-based/step-2.png)
+![Step 02 of 05: Contributor creates and syncs a fork](../assets/strategy-steps/fork-based/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Commit to a short branch in the fork</summary>
+<summary>Step 03 — Commit to a short branch in the fork</summary>
 
-![Checkpoint 3: Commit to a short branch in the fork](../assets/animation-steps/fork-based/step-3.png)
+![Step 03 of 05: Commit to a short branch in the fork](../assets/strategy-steps/fork-based/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Open a proposal and run checks and review</summary>
+<summary>Step 04 — Open a proposal and run checks and review</summary>
 
-![Checkpoint 4: Open a proposal and run checks and review](../assets/animation-steps/fork-based/step-4.png)
+![Step 04 of 05: Open a proposal and run checks and review](../assets/strategy-steps/fork-based/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Maintainer merges to upstream main</summary>
+<summary>Step 05 — Maintainer merges to upstream main</summary>
 
-![Checkpoint 5: Maintainer merges to upstream main](../assets/animation-steps/fork-based/step-5.png)
-</details>
+![Step 05 of 05: Maintainer merges to upstream main](../assets/strategy-steps/fork-based/step-05.png)
 </details>
 
 In a fork-based workflow, contributors create a personal or team-owned copy (a fork) of the canonical repository, push branches to that copy, and propose changes back through a pull or merge request. The canonical repository remains under maintainer control.

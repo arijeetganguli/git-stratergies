@@ -1,7 +1,7 @@
 # Strategy guides
 
 These pages describe common Git collaboration and release workflows. They are patterns that can be combined, not mutually exclusive products.
-Each strategy page includes a looping animation of its main branch lifecycle and expandable static checkpoints for step-by-step discussion. GitHub does not provide playback controls for GIFs.
+Each strategy page presents its workflow as numbered, expandable still images for step-by-step discussion.
 
 - [Trunk-based development](trunk-based.md)
 - [GitHub Flow](github-flow.md)

@@ -1,41 +1,35 @@
 # Environment branches: use with care
 
-![Animated caution diagram: environment branch promotions can drift and require reverse merges; promote the same artifact instead](../assets/animations/environment-branches.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Develop changes on the shared branch</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Develop changes on the shared branch</summary>
-
-![Checkpoint 1: Develop changes on the shared branch](../assets/animation-steps/environment-branches/step-1.png)
+![Step 01 of 05: Develop changes on the shared branch](../assets/strategy-steps/environment-branches/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Merge a snapshot into staging</summary>
+<summary>Step 02 — Merge a snapshot into staging</summary>
 
-![Checkpoint 2: Merge a snapshot into staging](../assets/animation-steps/environment-branches/step-2.png)
+![Step 02 of 05: Merge a snapshot into staging](../assets/strategy-steps/environment-branches/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Promote another snapshot to production</summary>
+<summary>Step 03 — Promote another snapshot to production</summary>
 
-![Checkpoint 3: Promote another snapshot to production](../assets/animation-steps/environment-branches/step-3.png)
+![Step 03 of 05: Promote another snapshot to production](../assets/strategy-steps/environment-branches/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Route hotfixes back through every branch</summary>
+<summary>Step 04 — Route hotfixes back through every branch</summary>
 
-![Checkpoint 4: Route hotfixes back through every branch](../assets/animation-steps/environment-branches/step-4.png)
+![Step 04 of 05: Route hotfixes back through every branch](../assets/strategy-steps/environment-branches/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Prefer building once and promoting the same artifact</summary>
+<summary>Step 05 — Prefer building once and promoting the same artifact</summary>
 
-![Checkpoint 5: Prefer building once and promoting the same artifact](../assets/animation-steps/environment-branches/step-5.png)
-</details>
+![Step 05 of 05: Prefer building once and promoting the same artifact](../assets/strategy-steps/environment-branches/step-05.png)
 </details>
 
 An environment-branch workflow keeps a persistent branch for each deployment environment, such as `testing`, `staging`, and `production`, and merges changes from one branch to the next to promote them.

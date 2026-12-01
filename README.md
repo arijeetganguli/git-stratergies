@@ -18,7 +18,7 @@ The diagrams are clickable shortcuts to the related guidance.
 
 <a href="docs/decision-guide.md"><img src="docs/assets/strategy-selector.svg" alt="Git branching strategy decision map: choose based on release cadence, supported versions, and contributor access" width="100%"></a>
 
-The strategy animations autoplay on GitHub. Since GitHub does not provide playback controls for GIFs, each strategy guide also has numbered, expandable checkpoints for inspecting and discussing one step at a time.
+Each strategy guide presents its workflow as numbered, expandable still images. Open a step to discuss it at your own pace.
 
 | I need to... | Start with... |
 |---|---|
@@ -85,9 +85,9 @@ It can be adapted, but its long-lived `develop` branch and release/hotfix merge 
 </details>
 
 <details>
-<summary>Can I pause a strategy animation to discuss a step?</summary>
+<summary>How can I review a strategy one step at a time?</summary>
 
-GitHub plays GIFs automatically and does not provide pause or frame-step controls. In each strategy guide, expand the checkpoint list and open a numbered step to view a static snapshot; the GIF remains available above as the moving overview.
+Each strategy guide has an expandable, numbered walkthrough. Open one step at a time to inspect the branch diagram and discuss the decision before moving to the next step.
 </details>
 
 ## Contributing

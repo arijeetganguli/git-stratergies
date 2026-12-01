@@ -1,41 +1,35 @@
 # OneFlow
 
-![Animated branching diagram: OneFlow integrates features into main, tags releases, and propagates hotfixes](../assets/animations/oneflow.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Use main as the shared development line</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Use main as the shared development line</summary>
-
-![Checkpoint 1: Use main as the shared development line](../assets/animation-steps/oneflow/step-1.png)
+![Step 01 of 05: Use main as the shared development line](../assets/strategy-steps/oneflow/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Review and merge a short feature branch</summary>
+<summary>Step 02 — Review and merge a short feature branch</summary>
 
-![Checkpoint 2: Review and merge a short feature branch](../assets/animation-steps/oneflow/step-2.png)
+![Step 02 of 05: Review and merge a short feature branch](../assets/strategy-steps/oneflow/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Identify a release with a version tag</summary>
+<summary>Step 03 — Identify a release with a version tag</summary>
 
-![Checkpoint 3: Identify a release with a version tag](../assets/animation-steps/oneflow/step-3.png)
+![Step 03 of 05: Identify a release with a version tag](../assets/strategy-steps/oneflow/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Branch a hotfix from the affected release</summary>
+<summary>Step 04 — Branch a hotfix from the affected release</summary>
 
-![Checkpoint 4: Branch a hotfix from the affected release](../assets/animation-steps/oneflow/step-4.png)
+![Step 04 of 05: Branch a hotfix from the affected release](../assets/strategy-steps/oneflow/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Propagate the fix back to main</summary>
+<summary>Step 05 — Propagate the fix back to main</summary>
 
-![Checkpoint 5: Propagate the fix back to main](../assets/animation-steps/oneflow/step-5.png)
-</details>
+![Step 05 of 05: Propagate the fix back to main](../assets/strategy-steps/oneflow/step-05.png)
 </details>
 
 OneFlow is a lightweight convention for versioned projects that want one primary development line rather than Gitflow's permanent `develop` branch. Implementations vary; agree on the exact branch and tag rules before adopting the name.

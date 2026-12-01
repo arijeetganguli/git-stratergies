@@ -1,41 +1,35 @@
 # Gitflow
 
-![Animated branching diagram: Gitflow moves changes through feature, develop, release, main, and hotfix branches](../assets/animations/gitflow.gif)
+## Step-by-step walkthrough
 
 <details>
-<summary>Pause and inspect the animation step by step</summary>
+<summary>Step 01 — Integrate upcoming work on develop</summary>
 
-GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
-
-<details>
-<summary>Step 1: Integrate upcoming work on develop</summary>
-
-![Checkpoint 1: Integrate upcoming work on develop](../assets/animation-steps/gitflow/step-1.png)
+![Step 01 of 05: Integrate upcoming work on develop](../assets/strategy-steps/gitflow/step-01.png)
 </details>
 
 <details>
-<summary>Step 2: Merge feature branches to develop</summary>
+<summary>Step 02 — Merge feature branches to develop</summary>
 
-![Checkpoint 2: Merge feature branches to develop](../assets/animation-steps/gitflow/step-2.png)
+![Step 02 of 05: Merge feature branches to develop](../assets/strategy-steps/gitflow/step-02.png)
 </details>
 
 <details>
-<summary>Step 3: Stabilize a release branch</summary>
+<summary>Step 03 — Stabilize a release branch</summary>
 
-![Checkpoint 3: Stabilize a release branch](../assets/animation-steps/gitflow/step-3.png)
+![Step 03 of 05: Stabilize a release branch](../assets/strategy-steps/gitflow/step-03.png)
 </details>
 
 <details>
-<summary>Step 4: Tag main and merge fixes back</summary>
+<summary>Step 04 — Tag main and merge fixes back</summary>
 
-![Checkpoint 4: Tag main and merge fixes back](../assets/animation-steps/gitflow/step-4.png)
+![Step 04 of 05: Tag main and merge fixes back](../assets/strategy-steps/gitflow/step-04.png)
 </details>
 
 <details>
-<summary>Step 5: Patch production via hotfix and propagate it</summary>
+<summary>Step 05 — Patch production via hotfix and propagate it</summary>
 
-![Checkpoint 5: Patch production via hotfix and propagate it](../assets/animation-steps/gitflow/step-5.png)
-</details>
+![Step 05 of 05: Patch production via hotfix and propagate it](../assets/strategy-steps/gitflow/step-05.png)
 </details>
 
 Gitflow is a structured model intended for versioned releases with separate development, release-stabilization, and production-maintenance paths. The classic model uses long-lived `main` and `develop` branches plus short-lived feature, release, and hotfix branches.
