@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: a release branch is cut from main, stabilized, and fixes are propagated back](../assets/animations/gitlab-flow.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Develop on the primary branch</summary>
+
+![Checkpoint 1: Develop on the primary branch](../assets/animation-steps/gitlab-flow/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Cut a release line when needed</summary>
+
+![Checkpoint 2: Cut a release line when needed](../assets/animation-steps/gitlab-flow/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Stabilize and test the release line</summary>
+
+![Checkpoint 3: Stabilize and test the release line](../assets/animation-steps/gitlab-flow/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Propagate release fixes back to main</summary>
+
+![Checkpoint 4: Propagate release fixes back to main](../assets/animation-steps/gitlab-flow/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Tag and deploy the verified release</summary>
+
+![Checkpoint 5: Tag and deploy the verified release](../assets/animation-steps/gitlab-flow/step-5.png)
+</details>
+</details>
+
 GitLab Flow is a family of workflows that combine topic branches with a primary development branch and, where needed, release or environment branches. The term is used in more than one way, so a team adopting it should document exactly what each branch represents and how changes move.
 
 ## Common variants

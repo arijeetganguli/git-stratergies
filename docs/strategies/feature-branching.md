@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: a feature branch is created, kept in sync, reviewed, merged, and deleted](../assets/animations/feature-branching.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Start at the current integration branch</summary>
+
+![Checkpoint 1: Start at the current integration branch](../assets/animation-steps/feature-branching/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Work in a focused topic branch</summary>
+
+![Checkpoint 2: Work in a focused topic branch](../assets/animation-steps/feature-branching/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Sync with the base and test together</summary>
+
+![Checkpoint 3: Sync with the base and test together](../assets/animation-steps/feature-branching/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Request review and resolve feedback</summary>
+
+![Checkpoint 4: Request review and resolve feedback](../assets/animation-steps/feature-branching/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Merge promptly and delete the branch</summary>
+
+![Checkpoint 5: Merge promptly and delete the branch](../assets/animation-steps/feature-branching/step-5.png)
+</details>
+</details>
+
 Feature branching means isolating a change on a branch before integrating it. It is a broad practice, not a complete release strategy: it does not prescribe branch lifetime, review policy, merge method, release cadence, or support for old versions.
 
 ## A healthy short-lived version

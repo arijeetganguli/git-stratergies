@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: a contributor works in a fork and submits a pull request for maintainers to merge upstream](../assets/animations/fork-based.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Maintainer publishes the canonical project</summary>
+
+![Checkpoint 1: Maintainer publishes the canonical project](../assets/animation-steps/fork-based/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Contributor creates and syncs a fork</summary>
+
+![Checkpoint 2: Contributor creates and syncs a fork](../assets/animation-steps/fork-based/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Commit to a short branch in the fork</summary>
+
+![Checkpoint 3: Commit to a short branch in the fork](../assets/animation-steps/fork-based/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Open a proposal and run checks and review</summary>
+
+![Checkpoint 4: Open a proposal and run checks and review](../assets/animation-steps/fork-based/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Maintainer merges to upstream main</summary>
+
+![Checkpoint 5: Maintainer merges to upstream main](../assets/animation-steps/fork-based/step-5.png)
+</details>
+</details>
+
 In a fork-based workflow, contributors create a personal or team-owned copy (a fork) of the canonical repository, push branches to that copy, and propose changes back through a pull or merge request. The canonical repository remains under maintainer control.
 
 Forking is a contribution and permission model, not a release strategy. Combine it with a clearly chosen integration workflow, such as GitHub Flow or trunk-based development.

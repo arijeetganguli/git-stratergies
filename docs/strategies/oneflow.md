@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: OneFlow integrates features into main, tags releases, and propagates hotfixes](../assets/animations/oneflow.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Use main as the shared development line</summary>
+
+![Checkpoint 1: Use main as the shared development line](../assets/animation-steps/oneflow/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Review and merge a short feature branch</summary>
+
+![Checkpoint 2: Review and merge a short feature branch](../assets/animation-steps/oneflow/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Identify a release with a version tag</summary>
+
+![Checkpoint 3: Identify a release with a version tag](../assets/animation-steps/oneflow/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Branch a hotfix from the affected release</summary>
+
+![Checkpoint 4: Branch a hotfix from the affected release](../assets/animation-steps/oneflow/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Propagate the fix back to main</summary>
+
+![Checkpoint 5: Propagate the fix back to main](../assets/animation-steps/oneflow/step-5.png)
+</details>
+</details>
+
 OneFlow is a lightweight convention for versioned projects that want one primary development line rather than Gitflow's permanent `develop` branch. Implementations vary; agree on the exact branch and tag rules before adopting the name.
 
 ## Common shape

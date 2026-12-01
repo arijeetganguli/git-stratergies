@@ -2,6 +2,42 @@
 
 ![Animated release-train diagram: ready changes enter the scheduled candidate while late work waits for the next departure](../assets/animations/release-trains.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Integrate continuously between departures</summary>
+
+![Checkpoint 1: Integrate continuously between departures](../assets/animation-steps/release-trains/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Set a cutoff and readiness checklist</summary>
+
+![Checkpoint 2: Set a cutoff and readiness checklist](../assets/animation-steps/release-trains/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Select ready changes for this train</summary>
+
+![Checkpoint 3: Select ready changes for this train](../assets/animation-steps/release-trains/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Test one release candidate and ship it</summary>
+
+![Checkpoint 4: Test one release candidate and ship it](../assets/animation-steps/release-trains/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Keep late changes safe for the next train</summary>
+
+![Checkpoint 5: Keep late changes safe for the next train](../assets/animation-steps/release-trains/step-5.png)
+</details>
+</details>
+
 A release train ships on a predictable schedule. Changes that are ready make a departure; changes that miss the cutoff wait for the next train. A train is a planning and scope policy, not a particular branch topology.
 
 ## Typical workflow

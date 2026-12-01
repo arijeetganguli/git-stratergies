@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: a focused topic branch moves through pull request review and merges into main](../assets/animations/github-flow.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Start with a known-good main</summary>
+
+![Checkpoint 1: Start with a known-good main](../assets/animation-steps/github-flow/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Push a focused topic branch</summary>
+
+![Checkpoint 2: Push a focused topic branch](../assets/animation-steps/github-flow/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Open a pull request and run checks</summary>
+
+![Checkpoint 3: Open a pull request and run checks](../assets/animation-steps/github-flow/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Review, approve, and merge</summary>
+
+![Checkpoint 4: Review, approve, and merge](../assets/animation-steps/github-flow/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Deploy from main and delete the topic branch</summary>
+
+![Checkpoint 5: Deploy from main and delete the topic branch](../assets/animation-steps/github-flow/step-5.png)
+</details>
+</details>
+
 GitHub Flow is a lightweight collaboration pattern: changes are proposed on short-lived branches, reviewed, merged to the default branch, and may then be deployed. It is not limited to GitHub; the same workflow can be implemented with other hosting services.
 
 ## Typical workflow

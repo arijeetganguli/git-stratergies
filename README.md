@@ -18,6 +18,8 @@ The diagrams are clickable shortcuts to the related guidance.
 
 <a href="docs/decision-guide.md"><img src="docs/assets/strategy-selector.svg" alt="Git branching strategy decision map: choose based on release cadence, supported versions, and contributor access" width="100%"></a>
 
+The strategy animations autoplay on GitHub. Since GitHub does not provide playback controls for GIFs, each strategy guide also has numbered, expandable checkpoints for inspecting and discussing one step at a time.
+
 | I need to... | Start with... |
 |---|---|
 | Integrate and release small changes often | [Trunk-based development](docs/strategies/trunk-based.md) or [GitHub Flow](docs/strategies/github-flow.md) |
@@ -80,6 +82,12 @@ They can. A repository's topology and its branching workflow are separate choice
 <summary>Does Gitflow work for continuous deployment?</summary>
 
 It can be adapted, but its long-lived `develop` branch and release/hotfix merge paths often add unnecessary steps for continuous deployment. Consider trunk-based development or GitHub Flow unless a real stabilization or version-support constraint justifies those branches.
+</details>
+
+<details>
+<summary>Can I pause a strategy animation to discuss a step?</summary>
+
+GitHub plays GIFs automatically and does not provide pause or frame-step controls. In each strategy guide, expand the checkpoint list and open a numbered step to view a static snapshot; the GIF remains available above as the moving overview.
 </details>
 
 ## Contributing

@@ -2,6 +2,42 @@
 
 ![Animated branching diagram: Gitflow moves changes through feature, develop, release, main, and hotfix branches](../assets/animations/gitflow.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Integrate upcoming work on develop</summary>
+
+![Checkpoint 1: Integrate upcoming work on develop](../assets/animation-steps/gitflow/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Merge feature branches to develop</summary>
+
+![Checkpoint 2: Merge feature branches to develop](../assets/animation-steps/gitflow/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Stabilize a release branch</summary>
+
+![Checkpoint 3: Stabilize a release branch](../assets/animation-steps/gitflow/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Tag main and merge fixes back</summary>
+
+![Checkpoint 4: Tag main and merge fixes back](../assets/animation-steps/gitflow/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Patch production via hotfix and propagate it</summary>
+
+![Checkpoint 5: Patch production via hotfix and propagate it](../assets/animation-steps/gitflow/step-5.png)
+</details>
+</details>
+
 Gitflow is a structured model intended for versioned releases with separate development, release-stabilization, and production-maintenance paths. The classic model uses long-lived `main` and `develop` branches plus short-lived feature, release, and hotfix branches.
 
 ## Branch roles

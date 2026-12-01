@@ -2,6 +2,42 @@
 
 ![Animated caution diagram: environment branch promotions can drift and require reverse merges; promote the same artifact instead](../assets/animations/environment-branches.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Develop changes on the shared branch</summary>
+
+![Checkpoint 1: Develop changes on the shared branch](../assets/animation-steps/environment-branches/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Merge a snapshot into staging</summary>
+
+![Checkpoint 2: Merge a snapshot into staging](../assets/animation-steps/environment-branches/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Promote another snapshot to production</summary>
+
+![Checkpoint 3: Promote another snapshot to production](../assets/animation-steps/environment-branches/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: Route hotfixes back through every branch</summary>
+
+![Checkpoint 4: Route hotfixes back through every branch](../assets/animation-steps/environment-branches/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Prefer building once and promoting the same artifact</summary>
+
+![Checkpoint 5: Prefer building once and promoting the same artifact](../assets/animation-steps/environment-branches/step-5.png)
+</details>
+</details>
+
 An environment-branch workflow keeps a persistent branch for each deployment environment, such as `testing`, `staging`, and `production`, and merges changes from one branch to the next to promote them.
 
 This is not the same as a release branch. A release branch represents a version or support line; an environment branch represents a deployment destination. Confusing the two creates unclear ownership and release history.

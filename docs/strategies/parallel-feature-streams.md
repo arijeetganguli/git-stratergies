@@ -2,6 +2,48 @@
 
 ![Animated Parallel Feature Streams diagram: dependent feature B is held while feature A fails, is reset or reworked, then merges when green before B is rebased onto main](../assets/animations/parallel-feature-streams.gif)
 
+<details>
+<summary>Pause and inspect the animation step by step</summary>
+
+GitHub autoplays the GIF above without playback controls. Expand a checkpoint below to hold that stage on screen.
+
+<details>
+<summary>Step 1: Start feature A from main</summary>
+
+![Checkpoint 1: Start feature A from main](../assets/animation-steps/parallel-feature-streams/step-1.png)
+</details>
+
+<details>
+<summary>Step 2: Develop A on its own branch</summary>
+
+![Checkpoint 2: Develop A on its own branch](../assets/animation-steps/parallel-feature-streams/step-2.png)
+</details>
+
+<details>
+<summary>Step 3: Stack dependent feature B on A</summary>
+
+![Checkpoint 3: Stack dependent feature B on A](../assets/animation-steps/parallel-feature-streams/step-3.png)
+</details>
+
+<details>
+<summary>Step 4: A fails testing; hold B and keep both changes out of main</summary>
+
+![Checkpoint 4: A fails testing; hold B and keep both changes out of main](../assets/animation-steps/parallel-feature-streams/step-4.png)
+</details>
+
+<details>
+<summary>Step 5: Rework A and merge only after checks pass</summary>
+
+![Checkpoint 5: Rework A and merge only after checks pass](../assets/animation-steps/parallel-feature-streams/step-5.png)
+</details>
+
+<details>
+<summary>Step 6: Rebase B onto updated main and release independently</summary>
+
+![Checkpoint 6: Rebase B onto updated main and release independently](../assets/animation-steps/parallel-feature-streams/step-6.png)
+</details>
+</details>
+
 **Parallel Feature Streams** is a practical, additive workflow for teams developing several substantial features at once when those features may be enabled or released at different times. It keeps isolation and conflict resolution at the developer/feature-branch level rather than turning release or environment branches into integration queues.
 
 PFS is a descriptive name for this handbook's pattern, not a claim that it is a standardized industry methodology. It combines long-running feature branches, frequent developer-side synchronization, dependency-aware review, and feature flags with a protected shared `main`.
