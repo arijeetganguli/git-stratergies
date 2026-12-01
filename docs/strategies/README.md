@@ -9,7 +9,7 @@ Each strategy page presents its workflow as numbered, expandable still images fo
 - [Gitflow](gitflow.md)
 - [OneFlow](oneflow.md)
 - [Feature-branch workflow](feature-branching.md)
-- [Parallel Feature Streams](parallel-feature-streams.md) — an additive pattern for parallel long-running and dependent work
+- [Parallel Feature Streams](parallel-feature-streams.md) — an additive pattern for parallel long-running, dependent, and independent feature work
 - [Release branches](release-branches.md)
 - [Release trains](release-trains.md)
 - [Fork-based contribution](fork-based.md)

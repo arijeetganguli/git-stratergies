@@ -25,7 +25,7 @@ Each strategy guide presents its workflow as numbered, expandable still images. 
 | Integrate and release small changes often | [Trunk-based development](docs/strategies/trunk-based.md) or [GitHub Flow](docs/strategies/github-flow.md) |
 | Stabilize a scheduled release | [Release branches](docs/strategies/release-branches.md) or [release trains](docs/strategies/release-trains.md) |
 | Maintain older supported versions | [Release branches](docs/strategies/release-branches.md) |
-| Develop several long-running features in parallel and release them independently | [Parallel Feature Streams](docs/strategies/parallel-feature-streams.md) |
+| Develop long-running features in parallel, whether dependent or independent | [Parallel Feature Streams](docs/strategies/parallel-feature-streams.md) |
 | Accept contributions without granting repository write access | [Fork-based contribution](docs/strategies/fork-based.md) |
 | Coordinate work across many repositories | [Multirepo guidance](docs/scenarios/multi-repository.md) |
 | Let components share code and change together | [Monorepo guidance](docs/scenarios/monorepos.md) |

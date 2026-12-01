@@ -53,6 +53,21 @@ PFS is a descriptive name for this handbook's pattern, not a claim that it is a 
 
 Do not use a permanent `develop`, release, staging, or production branch as a place to collect unrelated feature work. A short-lived release branch can still be used for a genuine stabilization/support need, but it is not the normal conflict-resolution layer in PFS.
 
+## Golden flow
+
+The golden flow is the normal path from starting a feature to releasing it. First classify the work as dependent or independent; most feature streams should be independent.
+
+1. Define the feature owner, acceptance tests, dependencies, and release gate.
+2. Start a private branch from the latest `main`. Branch from a prerequisite only when the feature cannot compile or be meaningfully tested without it.
+3. Implement small, testable slices. Keep incomplete functionality disabled behind a safe, tested feature flag when it needs to merge before release.
+4. Synchronize frequently with `main` (or the prerequisite branch for dependent work). Resolve conflicts and run integration checks on the developer-owned branch.
+5. Open a focused review and merge to `main` after required checks pass. Do not use release or environment branches as an integration queue.
+6. Merge dependent work in dependency order; independent work can merge as soon as it is ready, provided compatibility checks pass.
+7. Release management selects approved features from an exact, green `main` commit, records the enabled flags, and promotes the same build artifact.
+8. Retire completed branches and remove temporary flags after rollout and cleanup checks pass.
+
+The numbered diagram above illustrates the dependent A-to-B path. The independent parallel path is described below.
+
 ## Developer day to day
 
 ### Start and describe the stream
@@ -81,7 +96,7 @@ Resolve conflicts on the feature branch, with the owners of the touched code, th
 
 For a dependent branch B whose prerequisite A is not merged yet, update B against A rather than rebasing B onto `main`; otherwise B loses the prerequisite changes it needs to build and test.
 
-### Handle dependent features as a stack
+### Dependent features
 
 Represent dependencies as a directed list (A must land before B), not as a web of informal branch merges:
 
@@ -100,6 +115,18 @@ Represent dependencies as a directed list (A must land before B), not as a web o
    Here `feature/ABC-100` is the old A tip and `feature/ABC-200` is B. Verify the resulting diff before pushing. Preserve the old A tip until dependent branches are retargeted; coordinate first if B is shared.
 
 Avoid merging B back into A, then A into B, or otherwise creating cross-branch cycles. If the dependency is only a runtime dependency, prefer a stable interface or disabled feature flag so both changes can integrate independently.
+
+### Non-dependent parallel features
+
+When features A and B can each compile, test, and be reviewed without the other's unmerged code, treat them as independent streams:
+
+1. Branch both A and B from the latest `main`; do not stack B on A just because they are being developed at the same time.
+2. Give each stream its own owner, tests, review, and release gate. Keep shared API and data-contract changes backward-compatible so either feature can land first.
+3. Developers keep each open branch current with `main` and resolve any overlap in their own branch. Coordinate ownership for shared files and test the combined behavior before merging.
+4. Merge each feature to `main` as soon as its checks pass. Use separate flags or release criteria when the features need different rollout dates; never gather them on a release or environment branch.
+5. If B later proves to require A's code, make that dependency explicit and convert B to a stack on A rather than hiding the dependency in merge order.
+
+Independent streams can be integrated in either order and rolled out separately. This avoids dependent-branch retargeting and reduces coordination, while still requiring regular synchronization to keep conflicts small.
 
 ### Respond to failed tests and roll back a feature
 
