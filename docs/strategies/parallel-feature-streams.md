@@ -64,7 +64,8 @@ The golden flow is the normal path from starting a feature to releasing it. Firs
 5. Open a focused review and merge to `main` after required checks pass. Do not use release or environment branches as an integration queue.
 6. Merge dependent work in dependency order; independent work can merge as soon as it is ready, provided compatibility checks pass.
 7. Release management selects approved features from an exact, green `main` commit, records the enabled flags, and promotes the same build artifact.
-8. Retire completed branches and remove temporary flags after rollout and cleanup checks pass.
+8. After release, observe the rollout, decide whether to expand or roll back feature exposure, and record the outcome.
+9. Retire completed branches and remove temporary flags after rollout and cleanup checks pass.
 
 The numbered diagram above illustrates the dependent A-to-B path. The independent parallel path is described below.
 
@@ -154,6 +155,48 @@ For already shared or released history, prefer a new `git revert` commit (or the
 6. Publish from an immutable tag/commit, record the flag state, and confirm the rollback/fix-forward path.
 
 The release manager coordinates readiness and scope; developers resolve code conflicts before changes reach `main`. The release manager should not be routinely hand-merging parallel feature branches or resolving their conflicts on release/environment branches.
+
+## What happens after release
+
+A successful release is a rollout state, not a reason to stop ownership of the feature. PFS remains traceable after publication by keeping the release artifact, source commit, enabled flags, and rollout decisions connected.
+
+1. **Confirm deployment.** Verify that the intended artifact is running in each environment and that the deployment matches the recorded `main` commit and build ID.
+2. **Start with limited exposure.** Where operationally appropriate, enable flags for a small cohort or segment first. Keep the flag default off until the initial checks pass.
+3. **Observe the feature and its dependencies.** Monitor the feature owner’s error rate, latency, resource use, business metrics, and relevant migration or compatibility signals.
+4. **Keep the rollback path ready.** Define whether a feature is disabled first, whether the whole deployment is restored, or whether a fix-forward commit is required. Do not wait for an incident to decide.
+5. **Expand or stop the rollout.** Promote exposure according to predefined success criteria. Disable or halt the rollout if the signals fail, even if the underlying code remains deployable.
+6. **Resolve the next change on a current development line.** Fixes for current development go through a normal feature branch and `main`. Changes to an already released line follow the supported-release backport policy.
+7. **Clean up the branch and temporary flag.** Remove the feature branch after dependent branches are retargeted and the feature no longer needs isolation. Remove temporary flags after rollout is stable and no fallback compatibility need remains.
+8. **Record the outcome.** Preserve release notes, metrics, incidents, follow-up work, owners, and the date the flag or branch was removed.
+
+The owner remains responsible for the stream through rollout and cleanup. The release manager owns the release record and promotion decision; developers own code investigation and fixes; operations or the on-call owner owns runtime recovery. These roles may overlap in a small team, but the responsibilities should not be implicit.
+
+### Recovery choices after rollout
+
+| Situation | First choice | Git and release response |
+|---|---|---|
+| The feature is faulty but disabling it is safe | Disable the flag | Stop rollout; keep the artifact and tag unchanged; fix or revert on a normal development branch and validate before re-enable |
+| The deployment broke shared infrastructure or compatibility | Roll back or disable affected features | Restore the last known-good immutable artifact; disable configurations/flags if that is faster and safer |
+| The feature is being observed but metrics are inconclusive | Hold the rollout | Preserve the current exposure, continue observation against agreed criteria, and communicate the decision |
+| A small correction is safe to deploy | Fix forward | Create a reviewed, tested commit; build and promote a new immutable artifact; do not rewrite or retarget the published tag |
+| A supported older release needs the correction | Backport the fix | Patch the appropriate maintenance/release line, test that line, and merge or port an equivalent correction to `main` |
+
+Feature flags should be temporary. Retain permanent flags only for explicit, reviewed operational or subscription policies, and document their owners and semantics. Do not keep a successful temporary flag indefinitely as an informal branch or rollback mechanism.
+
+### Minimum post-release evidence
+
+Keep a small, reusable release record containing:
+
+- Source `main` commit and immutable artifact/build ID
+- Included and excluded features
+- Final flag names, owners, and enabled segments
+- Required checks and approvals
+- Deployment and rollout timestamps
+- Observed health and release-decision metrics
+- Rollback/fix-forward owner and actions taken
+- Known follow-up defects and flag/branch cleanup dates
+
+Use this evidence to decide both individual feature exposure and whether the PFS process itself needs adjustment.
 
 ## Keep conflicts manageable
 
