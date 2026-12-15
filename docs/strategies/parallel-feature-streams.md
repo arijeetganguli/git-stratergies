@@ -2,41 +2,29 @@
 
 ## Step-by-step walkthrough
 
-<details>
-<summary>Step 01 — Start feature A from main</summary>
+### Step 01 — Start feature A from main
 
 ![Step 01 of 06: Start feature A from main](../assets/strategy-steps/parallel-feature-streams/step-01.png)
-</details>
 
-<details>
-<summary>Step 02 — Develop A on its own branch</summary>
+### Step 02 — Develop A on its own branch
 
 ![Step 02 of 06: Develop A on its own branch](../assets/strategy-steps/parallel-feature-streams/step-02.png)
-</details>
 
-<details>
-<summary>Step 03 — Stack dependent feature B on A</summary>
+### Step 03 — Stack dependent feature B on A
 
 ![Step 03 of 06: Stack dependent feature B on A](../assets/strategy-steps/parallel-feature-streams/step-03.png)
-</details>
 
-<details>
-<summary>Step 04 — A fails testing; hold B and keep both changes out of main</summary>
+### Step 04 — A fails testing; hold B and keep both changes out of main
 
 ![Step 04 of 06: A fails testing; hold B and keep both changes out of main](../assets/strategy-steps/parallel-feature-streams/step-04.png)
-</details>
 
-<details>
-<summary>Step 05 — Rework A and merge only after checks pass</summary>
+### Step 05 — Rework A and merge only after checks pass
 
 ![Step 05 of 06: Rework A and merge only after checks pass](../assets/strategy-steps/parallel-feature-streams/step-05.png)
-</details>
 
-<details>
-<summary>Step 06 — Rebase B onto updated main and release independently</summary>
+### Step 06 — Rebase B onto updated main and release independently
 
 ![Step 06 of 06: Rebase B onto updated main and release independently](../assets/strategy-steps/parallel-feature-streams/step-06.png)
-</details>
 
 **Parallel Feature Streams** is a practical, additive workflow for teams developing several substantial features at once when those features may be enabled or released at different times. It keeps isolation and conflict resolution at the developer/feature-branch level rather than turning release or environment branches into integration queues.
 
